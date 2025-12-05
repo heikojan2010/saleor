@@ -1,0 +1,7 @@
+{% extends "ai_assistant/base.html" %}
+{% load webpack_loader static %}
+
+{% block content %}
+<div id="react-app"></div>
+{% render_bundle 'main' 'js' %}
+{% endblock %}

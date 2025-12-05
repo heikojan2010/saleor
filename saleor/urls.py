@@ -1,7 +1,8 @@
 from django.conf import settings
 from django.conf.urls.static import static
+from django.contrib import admin
 from django.contrib.staticfiles.views import serve
-from django.urls import re_path
+from django.urls import include, re_path
 from django.views.decorators.csrf import csrf_exempt
 
 from .core.views import jwks
@@ -16,6 +17,7 @@ from .product.views import digital_product
 from .thumbnail.views import handle_thumbnail
 
 urlpatterns = [
+    re_path(r"^admin/", admin.site.urls),
     re_path(
         r"^graphql/$",
         csrf_exempt(GraphQLView.as_view(backend=backend, schema=schema)),
@@ -52,6 +54,18 @@ urlpatterns = [
     ),
     re_path(r"^\.well-known/jwks.json$", jwks, name="jwks"),
 ]
+
+# Django AI Assistant URLs
+if getattr(settings, "ENABLE_AI_ASSISTANT", False):
+    from .ai_assistant_views import ai_chat_frontend
+
+    urlpatterns += [
+        # API endpoints for django-ai-assistant
+        re_path(r"^ai/", include("django_ai_assistant.urls")),
+        # React-based chat frontend
+        re_path(r"^ai-chat/$", ai_chat_frontend, name="ai-chat-frontend"),
+        re_path(r"^ai-chat/(?P<resource>.*)$", ai_chat_frontend, name="ai-chat-frontend-resource"),
+    ]
 
 if settings.DEBUG:
     from .core import views

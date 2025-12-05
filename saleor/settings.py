@@ -274,7 +274,11 @@ JWT_MANAGER_PATH = os.environ.get(
 
 MIDDLEWARE = [
     "django.middleware.security.SecurityMiddleware",
+    "django.contrib.sessions.middleware.SessionMiddleware",
     "django.middleware.common.CommonMiddleware",
+    "django.middleware.csrf.CsrfViewMiddleware",
+    "django.contrib.auth.middleware.AuthenticationMiddleware",
+    "django.contrib.messages.middleware.MessageMiddleware",
     "saleor.core.middleware.jwt_refresh_token_middleware",
 ]
 
@@ -295,10 +299,13 @@ INSTALLED_APPS = [
     "django.contrib.sites",
     "django.contrib.staticfiles",
     "django.contrib.postgres",
+    "django.contrib.admin",  # Added for AI Assistant authentication
+    "django.contrib.sessions",  # Added for AI Assistant authentication
+    "django.contrib.messages",  # Added for admin messaging
     "django_celery_beat",
     # Local apps
     "saleor.permission",
-    "saleor.auth",
+    "django.contrib.auth",  # Replaced saleor.auth for Django admin compatibility
     "saleor.plugins",
     "saleor.account",
     "saleor.discount",
@@ -337,6 +344,12 @@ if ENABLE_DJANGO_EXTENSIONS:
     INSTALLED_APPS += [
         "django_extensions",
     ]
+
+# Enable Django AI Assistant and MCP Server
+ENABLE_AI_ASSISTANT = get_bool_from_env("ENABLE_AI_ASSISTANT", True)
+if ENABLE_AI_ASSISTANT:
+    from .ai_settings import AI_INSTALLED_APPS, WEBPACK_LOADER
+    INSTALLED_APPS += AI_INSTALLED_APPS
 
 # Make the `logging` Python module capture `warnings.warn()` calls
 # This is needed in order to log them as JSON when DEBUG=False
@@ -597,6 +610,7 @@ PLACEHOLDER_IMAGES = {
 
 
 AUTHENTICATION_BACKENDS = [
+    "django.contrib.auth.backends.ModelBackend",  # Added for Django admin & AI Assistant
     "saleor.core.auth_backend.JSONWebTokenBackend",
     "saleor.core.auth_backend.PluginBackend",
 ]
@@ -1151,3 +1165,27 @@ patch_execution_context()
 # Patch `ExecutionResult` to remove all references that could result in reference cycles,
 # allowing memory to be freed immediately, without the need of a deep garbage collection cycle.
 patch_execution_result()
+
+# ==========================================
+# Django AI Assistant & MCP Server Settings
+# ==========================================
+if ENABLE_AI_ASSISTANT:
+    from .ai_settings import (
+        AI_ASSISTANT_INIT_API_FN,
+        AI_ASSISTANT_CAN_CREATE_THREAD_FN,
+        AI_ASSISTANT_CAN_VIEW_THREAD_FN,
+        AI_ASSISTANT_CAN_UPDATE_THREAD_FN,
+        AI_ASSISTANT_CAN_DELETE_THREAD_FN,
+        AI_ASSISTANT_CAN_CREATE_MESSAGE_FN,
+        AI_ASSISTANT_CAN_UPDATE_MESSAGE_FN,
+        AI_ASSISTANT_CAN_DELETE_MESSAGE_FN,
+        AI_ASSISTANT_CAN_RUN_ASSISTANT,
+        OLLAMA_HOST,
+        OLLAMA_DEFAULT_MODEL,
+        OPENAI_API_KEY,
+        OPENAI_API_BASE,
+        DJANGO_MCP_AUTHENTICATION_CLASSES,
+        MCP_SERVER_ENABLED,
+        MCP_SERVER_HOST,
+        MCP_SERVER_PORT,
+    )

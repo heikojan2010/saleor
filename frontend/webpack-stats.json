@@ -1,0 +1,108 @@
+{
+  "status": "done",
+  "assets": {
+    "main-1027863dc0e3c6518e17.js": {
+      "name": "main-1027863dc0e3c6518e17.js",
+      "path": "/app/frontend/assets/webpack_bundles/main-1027863dc0e3c6518e17.js",
+      "publicPath": "http://localhost:3030/webpack_bundles/main-1027863dc0e3c6518e17.js"
+    },
+    "main-1027863dc0e3c6518e17.js.map": {
+      "name": "main-1027863dc0e3c6518e17.js.map",
+      "path": "/app/frontend/assets/webpack_bundles/main-1027863dc0e3c6518e17.js.map",
+      "publicPath": "http://localhost:3030/webpack_bundles/main-1027863dc0e3c6518e17.js.map"
+    },
+    "main-195294570beedbecb8e3.js": {
+      "name": "main-195294570beedbecb8e3.js",
+      "path": "/app/frontend/assets/webpack_bundles/main-195294570beedbecb8e3.js",
+      "publicPath": "http://localhost:3030/webpack_bundles/main-195294570beedbecb8e3.js"
+    },
+    "main-195294570beedbecb8e3.js.map": {
+      "name": "main-195294570beedbecb8e3.js.map",
+      "path": "/app/frontend/assets/webpack_bundles/main-195294570beedbecb8e3.js.map",
+      "publicPath": "http://localhost:3030/webpack_bundles/main-195294570beedbecb8e3.js.map"
+    },
+    "main-7f12a5fa62dbfeae4bb2.js": {
+      "name": "main-7f12a5fa62dbfeae4bb2.js",
+      "path": "/app/frontend/assets/webpack_bundles/main-7f12a5fa62dbfeae4bb2.js",
+      "publicPath": "http://localhost:3030/webpack_bundles/main-7f12a5fa62dbfeae4bb2.js"
+    },
+    "main-7f12a5fa62dbfeae4bb2.js.map": {
+      "name": "main-7f12a5fa62dbfeae4bb2.js.map",
+      "path": "/app/frontend/assets/webpack_bundles/main-7f12a5fa62dbfeae4bb2.js.map",
+      "publicPath": "http://localhost:3030/webpack_bundles/main-7f12a5fa62dbfeae4bb2.js.map"
+    },
+    "main-86c1fbdbd8e38bc6790b.js": {
+      "name": "main-86c1fbdbd8e38bc6790b.js",
+      "path": "/app/frontend/assets/webpack_bundles/main-86c1fbdbd8e38bc6790b.js",
+      "publicPath": "http://localhost:3030/webpack_bundles/main-86c1fbdbd8e38bc6790b.js"
+    },
+    "main-86c1fbdbd8e38bc6790b.js.map": {
+      "name": "main-86c1fbdbd8e38bc6790b.js.map",
+      "path": "/app/frontend/assets/webpack_bundles/main-86c1fbdbd8e38bc6790b.js.map",
+      "publicPath": "http://localhost:3030/webpack_bundles/main-86c1fbdbd8e38bc6790b.js.map"
+    },
+    "main.6d503bfe734715fca385.hot-update.js": {
+      "name": "main.6d503bfe734715fca385.hot-update.js",
+      "path": "/app/frontend/assets/webpack_bundles/main.6d503bfe734715fca385.hot-update.js",
+      "publicPath": "http://localhost:3030/webpack_bundles/main.6d503bfe734715fca385.hot-update.js"
+    },
+    "main.6d503bfe734715fca385.hot-update.js.map": {
+      "name": "main.6d503bfe734715fca385.hot-update.js.map",
+      "path": "/app/frontend/assets/webpack_bundles/main.6d503bfe734715fca385.hot-update.js.map",
+      "publicPath": "http://localhost:3030/webpack_bundles/main.6d503bfe734715fca385.hot-update.js.map"
+    },
+    "main.6d503bfe734715fca385.hot-update.json": {
+      "name": "main.6d503bfe734715fca385.hot-update.json",
+      "path": "/app/frontend/assets/webpack_bundles/main.6d503bfe734715fca385.hot-update.json",
+      "publicPath": "http://localhost:3030/webpack_bundles/main.6d503bfe734715fca385.hot-update.json"
+    },
+    "main.7ec9ae4e7215d29cd912.hot-update.js": {
+      "name": "main.7ec9ae4e7215d29cd912.hot-update.js",
+      "path": "/app/frontend/assets/webpack_bundles/main.7ec9ae4e7215d29cd912.hot-update.js",
+      "publicPath": "http://localhost:3030/webpack_bundles/main.7ec9ae4e7215d29cd912.hot-update.js"
+    },
+    "main.7ec9ae4e7215d29cd912.hot-update.js.map": {
+      "name": "main.7ec9ae4e7215d29cd912.hot-update.js.map",
+      "path": "/app/frontend/assets/webpack_bundles/main.7ec9ae4e7215d29cd912.hot-update.js.map",
+      "publicPath": "http://localhost:3030/webpack_bundles/main.7ec9ae4e7215d29cd912.hot-update.js.map"
+    },
+    "main.7ec9ae4e7215d29cd912.hot-update.json": {
+      "name": "main.7ec9ae4e7215d29cd912.hot-update.json",
+      "path": "/app/frontend/assets/webpack_bundles/main.7ec9ae4e7215d29cd912.hot-update.json",
+      "publicPath": "http://localhost:3030/webpack_bundles/main.7ec9ae4e7215d29cd912.hot-update.json"
+    },
+    "main.83080f80013e2d2d2ed9.hot-update.js": {
+      "name": "main.83080f80013e2d2d2ed9.hot-update.js",
+      "path": "/app/frontend/assets/webpack_bundles/main.83080f80013e2d2d2ed9.hot-update.js",
+      "publicPath": "http://localhost:3030/webpack_bundles/main.83080f80013e2d2d2ed9.hot-update.js"
+    },
+    "main.83080f80013e2d2d2ed9.hot-update.js.map": {
+      "name": "main.83080f80013e2d2d2ed9.hot-update.js.map",
+      "path": "/app/frontend/assets/webpack_bundles/main.83080f80013e2d2d2ed9.hot-update.js.map",
+      "publicPath": "http://localhost:3030/webpack_bundles/main.83080f80013e2d2d2ed9.hot-update.js.map"
+    },
+    "main.83080f80013e2d2d2ed9.hot-update.json": {
+      "name": "main.83080f80013e2d2d2ed9.hot-update.json",
+      "path": "/app/frontend/assets/webpack_bundles/main.83080f80013e2d2d2ed9.hot-update.json",
+      "publicPath": "http://localhost:3030/webpack_bundles/main.83080f80013e2d2d2ed9.hot-update.json"
+    },
+    "main.css": {
+      "name": "main.css",
+      "path": "/app/frontend/assets/webpack_bundles/main.css",
+      "publicPath": "http://localhost:3030/webpack_bundles/main.css"
+    },
+    "main.css.map": {
+      "name": "main.css.map",
+      "path": "/app/frontend/assets/webpack_bundles/main.css.map",
+      "publicPath": "http://localhost:3030/webpack_bundles/main.css.map"
+    }
+  },
+  "chunks": {
+    "main": [
+      "main.css",
+      "main-86c1fbdbd8e38bc6790b.js",
+      "main.6d503bfe734715fca385.hot-update.js"
+    ]
+  },
+  "publicPath": "http://localhost:3030/webpack_bundles/"
+}

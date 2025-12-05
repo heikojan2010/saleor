@@ -239,10 +239,11 @@ TEMPLATES = [
     {
         "BACKEND": "django.template.backends.django.DjangoTemplates",
         "DIRS": [TEMPLATES_DIR],
+        "APP_DIRS": True,  # Added to enable app template loading for Django admin
         "OPTIONS": {
             "debug": DEBUG,
             "context_processors": context_processors,
-            "loaders": loaders,
+            # "loaders": loaders,  # Commented out because APP_DIRS=True is incompatible with custom loaders
             "string_if_invalid": '<< MISSING VARIABLE "%s" >>' if DEBUG else "",
         },
     }
